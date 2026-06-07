@@ -114,3 +114,4 @@ const right: CandidateData = {
 export const comparisonData: ComparisonData = { left, right };
 // nudge
 // works
+// recheck this
